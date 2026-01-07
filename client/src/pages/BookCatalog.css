@@ -1,0 +1,51 @@
+.book-catalog {
+  min-height: calc(100vh - 70px);
+  padding: 40px 0;
+}
+
+.book-catalog h1 {
+  margin-bottom: 30px;
+  color: #2c3e50;
+}
+
+.filters {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+}
+
+.search-input {
+  flex: 1;
+  min-width: 200px;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-size: 16px;
+}
+
+.category-select {
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-size: 16px;
+  min-width: 180px;
+}
+
+.no-books {
+  text-align: center;
+  padding: 60px 20px;
+  font-size: 18px;
+  color: #7f8c8d;
+}
+
+.description {
+  color: #555;
+  font-size: 14px;
+  margin: 10px 0;
+  line-height: 1.5;
+}
+
+
+
+
